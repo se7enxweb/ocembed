@@ -109,3 +109,5 @@ The $test variable contains an associative array of oembed response object.
 
 If ```ocembed.ini [OCEmbedSettings] Cache``` is enabled, all ocembed results are stored in ezsite_data table under the key 'oembed_cached_data'.
 To clear that cache, you can run ```php extension/ocembed/bin/php/clear_cache_data.php -s<siteaccess>```
+
+**Official status:** Officially Approved for Exponential 6.
