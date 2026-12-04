@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocembed-ls",
-    "description": "Opencontent oEmbed operators",
+    "name": "se7enxweb/ocembed",
+    "description": "Adds oEmbed template operators to Exponential for embedding media from other sites.",
     "type": "exponential-extension",
     "authors": [        
         {

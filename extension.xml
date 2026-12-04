@@ -2,7 +2,7 @@
 <extension name="ocembed">
     <metadata>
         <name>ocembed</name>
-        <version>1.5.7</version>
+        <version>1.5.8</version>
         <status>approved</status>
         <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
         <license>see the LICENSE file</license>

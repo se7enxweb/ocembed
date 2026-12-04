@@ -11,7 +11,7 @@ class ocembedInfo
     public static function info()
     {
         return array( 'Name' => "ocembed",
-                      'Version' => "1.5.7",
+                      'Version' => "1.5.8",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "see the LICENSE file",
